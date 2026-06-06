@@ -10,7 +10,7 @@ demonstrates a complete security audit methodology
 applied to a live AWS environment.
 
 ## Architecture
-![Security Audit Architecture](security-audit-architecture.png)
+![security-audit-architecture.drawio.png](security-audit-architecture.drawio.png)
 
 ## AWS Services Used
 - AWS CloudTrail
